@@ -46,9 +46,10 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+<img width="1600" height="702" alt="empd exp image 3" src="https://github.com/user-attachments/assets/2833eddf-1232-4a6b-9244-2ba1be95cfab" />
 
-### Name:
-### Register Number:
+### Name:TEJASRI R
+### Register Number:26017515
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
